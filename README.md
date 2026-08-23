@@ -1,11 +1,6 @@
-<img width="716" height="899" alt="Screenshot 2026-08-23 191527" src="https://github.com/user-attachments/assets/54b747e0-aaf0-4f34-9ef3-25fdc8295ed8" />
-# Rainfallpred-MLflw
-Absolutely. Based on your **Rainfall Prediction Using Python & MLflow notebook**, your Flask app, and the workflow we just got running, here is a polished, detailed `README.md` you can use for **`Rainfallpred-MLflw`**.
-
-I’ve kept the README grounded in what your project actually does: data cleaning, EDA, class balancing through downsampling, Random Forest + GridSearchCV, MLflow tracking/model registration, and Flask deployment. Your notebook confirms those steps and the MLflow experiment/model names. 
-
----
-
+<p align="center">
+  <img src="your-image.png" alt="Rainfall Prediction App" width="700">
+</p>
 # 🌧️ Rainfallpred-MLflw
 
 ### Rainfall Prediction using Machine Learning, MLflow & Flask
