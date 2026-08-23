@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="your-image.png" alt="Rainfall Prediction App" width="700">
+  <img
+    src="https://github.com/user-attachments/assets/3f3ca30b-9511-4754-8260-7b1fba45b3a7"
+    alt="Rainfall Prediction App"
+    width="500"
+  >
 </p>
 # 🌧️ Rainfallpred-MLflw
 
